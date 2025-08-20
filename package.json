@@ -1,0 +1,16 @@
+{
+  "name": "node-js-project",
+  "version": "1.0.0",
+  "description": "A simple Node.js project with Express and Jest",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "jest": "^30.0.5",
+    "supertest": "^7.1.4"
+  }
+}
